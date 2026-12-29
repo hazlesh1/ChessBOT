@@ -4,9 +4,9 @@
 
 **Date:** 2026/02/01 (start) - 2026/04/29 (end)
 
-**Developer:** Leo Girard, (14)
+**Developer:** Leo Girard
 
-**Location:** Netherlands Den Haag
+**Location:** Netherlands
 
 ---
 
