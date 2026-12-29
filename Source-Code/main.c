@@ -879,7 +879,7 @@ void unmake_move(Board *board, uint32_t move) {
     else if (cap) {
 
         if (cap_pce >= P && cap_pce <= k) {
-            clear_bit(board->bitboards[cap_pce], trg);
+            set_bit(board->bitboards[cap_pce], trg);
         }
     }
 
